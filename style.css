@@ -1,0 +1,65 @@
+body {
+    background-color: maroon;
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+p {
+    font-size: 25px;
+    color: lightgoldenrodyellow;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: auto;
+}
+
+th, td {
+    border: 1px solid mintcream;
+    padding: 20px;
+}
+
+th {
+    color: turquoise;
+}
+
+td {
+    color: white;
+}
+
+a {
+    color: hotpink;
+    cursor: pointer;
+}
+
+a:hover {
+    color: white;
+}
+
+label {
+    color: white;
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background-color: turquoise;
+    color: maroon;
+    border-radius: 50px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+}
